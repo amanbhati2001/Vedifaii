@@ -98,8 +98,7 @@
 }
 
 .tp-shortcut-item:hover {
-    background: #4a6a27;
-}
+    background: #8CC63F;}
 
 .tp-arrow {
     margin-left: auto;
@@ -157,8 +156,7 @@
     bottom: 0;
     left: 0;
     right: 0;
-    background: #4a6a27;
-    display: flex;
+    background: #8CC63F;    display: flex;
     justify-content: space-around;
     align-items: center;
     padding: 16px 0;

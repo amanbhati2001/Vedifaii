@@ -82,8 +82,7 @@
     width: 45px;
     height: 45px;
     border-radius: 50%;
-    background: #4a6a27;
-    display: flex;
+    background: #8CC63F;    display: flex;
     justify-content: center;
     align-items: center;
     cursor: pointer;
@@ -91,8 +90,7 @@
 }
 
 .header-chat:hover {
-    background: #8cc63f;
-}
+    background: #8CC63F;}
 
 .header-chat-icon {
     color: #fff;

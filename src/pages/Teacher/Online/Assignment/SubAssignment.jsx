@@ -762,8 +762,7 @@ const SubAssignment = () => {
         }
 
         .sub-btn-primary {
-          background: #4a6a27;
-          color: white;
+          background: #8CC63F;          color: white;
         }
 
         .sub-btn-primary:hover {
@@ -1230,8 +1229,7 @@ const SubAssignment = () => {
           display: flex;
           align-items: center;
           gap: 6px;
-          background: #4a6a27;
-          color: white;
+          background: #8CC63F;          color: white;
           border: none;
           padding: 8px 12px;
           border-radius: 6px;

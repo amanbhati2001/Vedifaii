@@ -373,8 +373,7 @@ const Attendance = () => {
           align-items: center;
           gap: 8px;
           padding: 10px 20px;
-          background: #4a6a27;
-          color: white;
+          background: #8CC63F;          color: white;
           border: none;
           border-radius: 8px;
           font-size: 0.9rem;
@@ -502,8 +501,7 @@ const Attendance = () => {
         }
 
         .att-students-count {
-          background: #4a6a27;
-          color: white;
+          background: #8CC63F;          color: white;
           padding: 4px 12px;
           border-radius: 12px;
           font-size: 0.8rem;

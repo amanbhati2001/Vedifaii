@@ -9,8 +9,7 @@
 
 /* Header */
 .sch-header {
-  background: #4a6a27;
-  padding: 16px;
+  background: #8CC63F;  padding: 16px;
   position: sticky;
   top: 0;
   z-index: 100;
@@ -86,8 +85,7 @@
   left: 0;
   right: 0;
   height: 3px;
-  background: #4a6a27;
-}
+  background: #8CC63F;}
 
 .sch-tab:hover {
   color: #4a6a27;
@@ -262,8 +260,7 @@
 }
 
 .sch-profile-btn {
-  background: #4a6a27;
-  color: #ffffff;
+  background: #8CC63F;  color: #ffffff;
   justify-content: space-between;
 }
 
@@ -332,8 +329,7 @@
 }
 
 .sch-weekly-time {
-  background: #4a6a27;
-  color: #ffffff;
+  background: #8CC63F;  color: #ffffff;
   padding: 6px 10px;
   border-radius: 6px;
   font-size: 0.8rem;
@@ -372,8 +368,7 @@
   bottom: 0;
   left: 0;
   right: 0;
-  background: #4a6a27;
-  display: flex;
+  background: #8CC63F;  display: flex;
   justify-content: space-around;
   align-items: center;
   padding: 12px 0;

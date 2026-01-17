@@ -39,9 +39,16 @@ const Select = () => {
       </div>
 
       {/* Website Link */}
-      <p className="sel-website-link">
-        <a href="/admin">Admin</a>
-      </p>
+    <p className="sel-website-link">
+  <a 
+    href="https://vadifai.com" 
+    target="_blank" 
+    rel="noopener noreferrer"
+  >
+    Vadifai.com
+  </a>
+</p>
+
     </section>
   );
 };

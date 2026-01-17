@@ -1,5 +1,5 @@
 import { useState, useRef } from 'react';
-import { motion, useScroll, useTransform, useMotionValue, useSpring } from 'framer-motion';
+import {  useScroll, useTransform } from 'framer-motion';
 
 const PersonalizedLearning = () => {
   const containerRef = useRef(null);
@@ -58,15 +58,13 @@ const PersonalizedLearning = () => {
     >
       {/* Background Elements */}
       <div className="absolute inset-0">
-        <motion.div 
-          style={{ y: y1 }}
+        <motion.div
+          style={{ y: y1, backgroundColor: accentColor }}
           className="absolute top-1/4 left-1/4 w-64 h-64 rounded-full blur-3xl opacity-10"
-          style={{ backgroundColor: accentColor }}
         />
         <motion.div 
-          style={{ y: y2 }}
+          style={{ y: y2, backgroundColor: primaryColor }}
           className="absolute bottom-1/4 right-1/4 w-80 h-80 rounded-full blur-3xl opacity-10"
-          style={{ backgroundColor: primaryColor }}
         />
       </div>
 
@@ -159,7 +157,8 @@ const PersonalizedLearning = () => {
               <div className="absolute inset-0 bg-white/10 translate-x-full group-hover/btn:translate-x-0 transition-transform duration-500" />
               
               {/* Border Glow */}
-              <div className="absolute -inset-0.5 rounded-full opacity-0 group-hover/btn:opacity-100 transition-opacity duration-500 blur-sm"
+              <div 
+                className="absolute -inset-0.5 rounded-full opacity-0 group-hover/btn:opacity-100 transition-opacity duration-500 blur-sm"
                 style={{ backgroundColor: accentColor }}
               />
             </motion.button>
@@ -202,7 +201,8 @@ const PersonalizedLearning = () => {
               whileHover={{ scale: 1.03 }}
               className="relative group"
             >
-              <div className="text-center p-6 border border-white/10 rounded-2xl transition-all duration-300 group-hover:border-white/20"
+              <div 
+                className="text-center p-6 border border-white/10 rounded-2xl transition-all duration-300 group-hover:border-white/20"
                 style={{ backgroundColor: `${primaryColor}10` }}
               >
                 {/* Icon */}
@@ -243,20 +243,20 @@ const FloatingCard = ({ feature, index, primaryColor, accentColor }) => {
   
   // Calculate positions for cards
   const positions = [
-    { top: '10%', left: '5%', delay: 0 },
-    { top: '15%', right: '5%', delay: 0.2 },
-    { bottom: '25%', left: '10%', delay: 0.4 },
-    { bottom: '10%', right: '10%', delay: 0.6 }
+    { top: '10%', left: '5%' },
+    { top: '15%', right: '5%' },
+    { bottom: '25%', left: '10%' },
+    { bottom: '10%', right: '10%' }
   ];
 
   const position = positions[index];
+  const delay = index * 0.2;
 
   return (
     <motion.div
       initial={{ opacity: 0, scale: 0.8, y: 50, ...position }}
       whileInView={{ opacity: 1, scale: 1, y: 0 }}
       viewport={{ once: true }}
-      transition={{ duration: 0.6, delay: position.delay }}
       whileHover={{ scale: 1.05 }}
       onMouseEnter={() => setIsHovered(true)}
       onMouseLeave={() => setIsHovered(false)}
@@ -265,6 +265,8 @@ const FloatingCard = ({ feature, index, primaryColor, accentColor }) => {
         rotate: [0, 1, 0, -1, 0]
       }}
       transition={{
+        opacity: { duration: 0.6, delay: delay },
+        scale: { duration: 0.6, delay: delay },
         y: {
           duration: 4,
           repeat: Infinity,
@@ -310,12 +312,14 @@ const FloatingCard = ({ feature, index, primaryColor, accentColor }) => {
           >
             <div className="relative">
               {/* Icon Glow */}
-              <div className="absolute inset-0 rounded-2xl opacity-0 group-hover:opacity-30 transition-opacity duration-500 blur-xl"
+              <div 
+                className="absolute inset-0 rounded-2xl opacity-0 group-hover:opacity-30 transition-opacity duration-500 blur-xl"
                 style={{ backgroundColor: accentColor }}
               />
               
               {/* Icon */}
-              <div className="relative w-16 h-16 rounded-2xl flex items-center justify-center text-3xl"
+              <div 
+                className="relative w-16 h-16 rounded-2xl flex items-center justify-center text-3xl"
                 style={{ backgroundColor: `${primaryColor}40` }}
               >
                 {feature.icon}
@@ -348,7 +352,8 @@ const FloatingCard = ({ feature, index, primaryColor, accentColor }) => {
         </div>
 
         {/* Corner Accent */}
-        <div className="absolute bottom-0 right-0 w-16 h-16 rounded-tl-2xl opacity-0 group-hover:opacity-10 transition-opacity duration-500"
+        <div 
+          className="absolute bottom-0 right-0 w-16 h-16 rounded-tl-2xl opacity-0 group-hover:opacity-10 transition-opacity duration-500"
           style={{ backgroundColor: accentColor }}
         />
       </div>

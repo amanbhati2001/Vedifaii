@@ -59,8 +59,7 @@
     width: 66%;
     /* Step 2 of 3 */
     height: 100%;
-    background: #4a6a27;
-    transition: width 0.4s ease;
+    background: #8CC63F;    transition: width 0.4s ease;
 }
 
 
@@ -112,8 +111,7 @@
 }
 
 .second-btn:hover {
-    background: #4a6a27;
-    color: #fff;
+    background: #8CC63F;    color: #fff;
 }
 
 
@@ -142,8 +140,7 @@
 }
 
 .second-dot.active {
-    background: #4a6a27;
-}
+    background: #8CC63F;}
 
 
 /* Responsive */

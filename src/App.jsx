@@ -11,7 +11,7 @@ import EthicStart from "./pages/Teacher/Test/Ethic/Ethic";
 import EthicTimeout from "./pages/Teacher/Test/Time-out/Time";
 import EthicMCQ from "./pages/Teacher/Test/MCQ/MCQ";
 import SubmitPage from "./pages/Teacher/Test/Submit/Submit";
-import Fail from "./pages/Teacher/Test/Result/pass/pass";
+import Fail from "./pages/Teacher/Test/Result/Fail/Fail";
 import Pass from "./pages/Teacher/Test/Result/Pass/Pass";
 // import Profile from "./pages/Teacher/Profile/Profile";
 import Profile from "./pages/Teacher/Online/Profile/Profile";
@@ -45,8 +45,8 @@ import Recharge from "./pages/Parent/Payment/Recharge";
 import PRequest from "./pages/Parent/Permission/Request";
 import StudentPerformance from "./pages/Parent/Performance/Student-Performance";
 import CourseViewDashboard from "./pages/Parent/Performance/ViewCourse";
+import StudentOnline from "./pages/Student/Online/Profile/Profile";
 // import StudentOnline from "./pages/Student/Online/Profile/Profile";
-import StudentOnline from "./pages/Teacher/Reels/Detail/Detail";
 
 
 import StudentLog from "./pages/Student/Log/Log";
@@ -59,7 +59,6 @@ import AITutor from "./pages/Student/Online/AI/AI";
 import Admin from "./Admin/Admin";
 import Reels from "./pages/Teacher/Reels/Reels";
 import Ram from "./pages/RelationshipManager/Ram";
-
 import ReelFeedPage from "./pages/Teacher/Online/Profile/Reels/Reelss";
 import ReelCreator from "./pages/Teacher/Online/Profile/Reels/Reelss";
 import TeacherGrowth from "./pages/Teacher/Online/Profile/Growth/TeacherGrowth";
@@ -86,8 +85,8 @@ function App() {
         <Route path="/time-out" element={<EthicTimeout />} />
         <Route path="/mcq" element={<EthicMCQ />} />
         <Route path="/submitted" element={<SubmitPage />} />
-        <Route path="/result" element={<Fail />} />
-        <Route path="/pass" element={<Pass />} />
+        <Route path="/result" element={<Pass />} />
+        <Route path="/pass" element={<Fail />} />
         <Route path="/profile" element={<Profile />} />
         <Route path="/profile-review" element={<ProfileReview />} />
         <Route path="/reels" element={<Reels />} />
@@ -139,7 +138,6 @@ function App() {
         <Route path="/home" element={<Home />} />
         <Route path="/videos" element={<Videos />} />
         <Route path="/Growth" element={<Growth />} />
-
         <Route path="/classes" element={<Classes />} />
 
       </Routes>

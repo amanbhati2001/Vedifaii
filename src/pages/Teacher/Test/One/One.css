@@ -61,8 +61,7 @@
     width: 33%;
     /* Step 1 of 3 */
     height: 100%;
-    background: #4a6a27;
-    transition: width 0.4s ease;
+    background: #8CC63F;    transition: width 0.4s ease;
 }
 
 
@@ -143,8 +142,7 @@
 }
 
 .one-btn:hover {
-    background: #4a6a27;
-    color: #fff;
+    background: #8CC63F;    color: #fff;
 }
 
 
@@ -165,8 +163,7 @@
 }
 
 .one-dot.active {
-    background: #4a6a27;
-}
+    background: #8CC63F;}
 
 
 /* Responsive */

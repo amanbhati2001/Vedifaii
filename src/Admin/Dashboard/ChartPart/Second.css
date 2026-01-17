@@ -42,8 +42,7 @@
 }
 
 .ann-announcement-btn:hover {
-    background: #8CC63F;
-    color: white;
+    background: #8CC63F;    color: white;
 }
 
 
@@ -221,8 +220,7 @@
 
 .ann-browse-btn {
     display: inline-block;
-    background: #8CC63F;
-    color: white;
+    background: #8CC63F;    color: white;
     padding: 0.75rem 1.5rem;
     border-radius: 8px;
     font-weight: 600;
@@ -232,8 +230,7 @@
 }
 
 .ann-browse-btn:hover {
-    background: #4A6A27;
-}
+    background: #8CC63F;}
 
 .ann-file-input {
     display: none;
@@ -284,8 +281,7 @@
 
 .ann-radio:checked+.ann-radio-custom {
     border-color: #8CC63F;
-    background: #8CC63F;
-}
+    background: #8CC63F;}
 
 .ann-radio:checked+.ann-radio-custom::after {
     content: '';
@@ -364,8 +360,7 @@
 }
 
 .ann-toggle-input:checked+.ann-toggle-slider {
-    background: #8CC63F;
-}
+    background: #8CC63F;}
 
 .ann-toggle-input:checked+.ann-toggle-slider::before {
     transform: translateX(20px);
@@ -425,13 +420,11 @@
 }
 
 .ann-btn-primary {
-    background: #8CC63F;
-    color: white;
+    background: #8CC63F;    color: white;
 }
 
 .ann-btn-primary:hover {
-    background: #4A6A27;
-    transform: translateY(-1px);
+    background: #8CC63F;    transform: translateY(-1px);
 }
 
 .ann-btn-secondary {

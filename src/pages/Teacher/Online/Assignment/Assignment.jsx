@@ -793,8 +793,7 @@ const Assignment = () => {
         }
 
         .assi-btn-primary {
-          background: #4a6a27;
-          color: white;
+          background: #8CC63F;          color: white;
         }
 
         .assi-btn-secondary {
@@ -845,8 +844,7 @@ const Assignment = () => {
 
         .assi-filter-btn.active,
         .assi-filter-btn:hover {
-          background: #4a6a27;
-          color: white;
+          background: #8CC63F;          color: white;
         }
 
         .assi-stats {
@@ -957,8 +955,7 @@ const Assignment = () => {
         }
 
         .assi-view-btn {
-          background: #4a6a27;
-          color: white;
+          background: #8CC63F;          color: white;
           border: none;
           padding: 8px 16px;
           border-radius: 6px;
@@ -1122,8 +1119,7 @@ const Assignment = () => {
         }
 
         .assi-detail-file-btn:hover {
-          background: #4a6a27;
-          color: white;
+          background: #8CC63F;          color: white;
         }
 
         .assi-detail-actions {
@@ -1276,8 +1272,7 @@ const Assignment = () => {
         }
 
         .assi-browse-btn {
-          background: #4a6a27;
-          color: white;
+          background: #8CC63F;          color: white;
           padding: 10px 20px;
           border-radius: 6px;
           cursor: pointer;
@@ -1295,8 +1290,7 @@ const Assignment = () => {
 
         .assi-next-btn {
           width: 100%;
-          background: #4a6a27;
-          color: white;
+          background: #8CC63F;          color: white;
           padding: 15px;
           border: none;
           border-radius: 8px;
@@ -1340,8 +1334,7 @@ const Assignment = () => {
 
         .assi-select-all-btn:hover,
         .assi-deselect-all-btn:hover {
-          background: #4a6a27;
-          color: white;
+          background: #8CC63F;          color: white;
         }
 
         .assi-student-list {
@@ -1383,8 +1376,7 @@ const Assignment = () => {
         }
 
         .assi-checkbox:checked + .assi-checkbox-custom {
-          background: #4a6a27;
-        }
+          background: #8CC63F;        }
 
         .assi-checkbox:checked + .assi-checkbox-custom::after {
           content: '✓';
@@ -1425,8 +1417,7 @@ const Assignment = () => {
         }
 
         .assi-publish-btn {
-          background: #4a6a27;
-          color: white;
+          background: #8CC63F;          color: white;
         }
 
         .assi-publish-btn:hover {

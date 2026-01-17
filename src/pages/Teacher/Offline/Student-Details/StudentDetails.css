@@ -11,8 +11,7 @@
 /* Header */
 
 .view-header {
-    background: #4a6a27;
-    padding: 16px;
+    background: #8CC63F;    padding: 16px;
     position: sticky;
     top: 0;
     z-index: 100;
@@ -225,8 +224,7 @@
 }
 
 .view-profile-btn {
-    background: #4a6a27;
-    color: #ffffff;
+    background: #8CC63F;    color: #ffffff;
     border: none;
     padding: 10px 20px;
     border-radius: 8px;
@@ -257,8 +255,7 @@
     bottom: 0;
     left: 0;
     right: 0;
-    background: #4a6a27;
-    display: flex;
+    background: #8CC63F;    display: flex;
     justify-content: space-around;
     align-items: center;
     padding: 12px 0;

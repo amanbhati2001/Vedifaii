@@ -45,7 +45,6 @@ const Welcome = () => {
           </a>
           
         </div>
-
         {/* Website Link */}
         <a
           href="https://yourwebsite.com"

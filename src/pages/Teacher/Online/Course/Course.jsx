@@ -279,8 +279,7 @@ const Courses = () => {
 
         .cou-view-btn {
           padding: 12px 20px;
-          background: #4a6a27;
-          color: white;
+          background: #8CC63F;          color: white;
           border: none;
           border-radius: 8px;
           font-size: 0.9rem;

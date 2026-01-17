@@ -45,27 +45,26 @@
     font-size: 0.9rem;
     margin-bottom: 5px;
     text-align: start;
-    color: #4a6a27;
+    color: #679641;
 }
 
 .log-input-group input {
     border: none;
-    border-bottom: 2px solid #8cc63f;
+    border-bottom: 2px solid #679641;
     padding: 10px 0;
     font-size: 1rem;
     outline: none;
 }
 
 .log-input-group input::placeholder {
-    color: rgba(74, 106, 39, 0.5);
+    color: #679641;
 }
 
 
 /* Send OTP button */
 
 .log-btn {
-    background: #8cc63f;
-    color: #fff;
+    background: #679641;    color: #fff;
     border: none;
     padding: 12px;
     border-radius: 25px;
@@ -76,8 +75,7 @@
 }
 
 .log-btn:hover {
-    background: #4a6a27;
-}
+    background:  #8CC63F;}
 
 
 /* OR separator */
@@ -85,7 +83,7 @@
 .log-or {
     margin: 25px 0;
     font-weight: 600;
-    color: #4a6a27;
+    color: #679641;
 }
 
 .log-or span {
@@ -127,11 +125,11 @@
 .log-footer {
     margin-top: 30px;
     font-size: 0.85rem;
-    color: #4a6a27;
+    color: #679641;
 }
 
 .log-footer a {
-    color: #4a6a27;
+    color: #679641;
     font-weight: 600;
     text-decoration: underline;
     margin: 0 3px;

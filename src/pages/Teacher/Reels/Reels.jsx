@@ -16,10 +16,10 @@ import TeacherProfile from './Detail/Detail';
 function Reels() {
   return (
     <div>
-      <TeacherProfile/>
-      {/* <AllCourses/> */}
-      {/* <CourseDetails/> */}
-        {/* <Header/>
+      {/* <TeacherProfile/>
+      <AllCourses/>
+      <CourseDetails/>
+        <Header/>
         <HeroCarousel/>
       <TopTeachers/>
       <Courses/>

@@ -87,8 +87,7 @@
     align-items: center;
     gap: 8px;
     border: none;
-    background: #8cc63f;
-    color: white;
+    background: #8CC63F;    color: white;
     padding: 10px 18px;
     border-radius: 25px;
     font-size: 15px;
@@ -98,8 +97,7 @@
 }
 
 .pass-btn:hover {
-    background: #4a6a27;
-    transform: scale(1.05);
+    background: #8CC63F;    transform: scale(1.05);
 }
 
 .pass-icon {
@@ -178,8 +176,7 @@
 }
 
 .pass-complete-btn:hover {
-    background: #8cc63f;
-    color: #fff;
+    background: #8CC63F;    color: #fff;
 }
 
 .pass-user-icon {

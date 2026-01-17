@@ -135,8 +135,7 @@
 
 /* Submit Button */
 .rq-submit-btn {
-    background: #4a6a27;
-    color: white;
+    background: #8CC63F;    color: white;
     border: none;
     border-radius: 12px;
     padding: 18px 24px;
@@ -345,8 +344,7 @@
 }
 
 .rq-textarea::-webkit-scrollbar-thumb {
-    background: #4a6a27;
-    border-radius: 3px;
+    background: #8CC63F;    border-radius: 3px;
 }
 
 .rq-textarea::-webkit-scrollbar-thumb:hover {
